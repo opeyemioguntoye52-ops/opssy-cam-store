@@ -1,0 +1,6 @@
+{
+  "name": "opssyimages",
+  "description": "Camera bodies, lenses, cinema rigs, gimbals, and audio gear in Ikeja, Lagos. Serial-verified hardware, same-day Lagos dispatch, and in-store trade-ins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

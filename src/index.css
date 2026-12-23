@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-script: "Caveat", cursive;
+  --color-obsidian: #070b12;
+  --color-obsidian-soft: #0e141f;
+  --color-brand: #f58220;
+  --color-brand-hover: #e06d0e;
+  --color-surface: #f3f5f8;
+  --color-border-subtle: #e2e6ec;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+.font-script-accent {
+  font-family: var(--font-script);
+}
+
+/* Warm diagonal studio light streaks echoing the reference hero and banner */
+.hero-light-beam {
+  background: linear-gradient(
+    125deg,
+    transparent 38%,
+    rgba(245, 130, 32, 0.22) 48%,
+    rgba(245, 130, 32, 0.06) 52%,
+    transparent 62%
+  );
+}
+
+.hero-orange-slash {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(245, 130, 32, 0.85),
+    rgba(255, 174, 82, 0.95),
+    transparent
+  );
+}
+
+.hero-pedestal-ring {
+  box-shadow:
+    0 0 0 1px rgba(245, 130, 32, 0.55),
+    0 0 28px rgba(245, 130, 32, 0.22),
+    inset 0 1px 0 rgba(255, 196, 130, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
